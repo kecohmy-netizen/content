@@ -1,0 +1,8 @@
+{
+  "name": "Opal AI - SaaS for Prompt Engineering",
+  "description": "A sophisticated platform for Prompt Engineers to auto-generate, refine, and manage AI prompts with modern dark iridescent aesthetics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
